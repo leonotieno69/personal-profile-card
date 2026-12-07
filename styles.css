@@ -20,9 +20,9 @@ h3 {
 #profile-border{
   background-color: #031634;
   border-radius: 20px;
-  width: 35em;
-  height: fit-content;
-  padding: 2em;
+  width: auto;
+  height: auto;
+  padding: 1em;
 
 }
 #profile-picture{
