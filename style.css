@@ -1,0 +1,43 @@
+body{
+  padding: 25px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #E8DDCB;
+
+}
+#profile-top{
+  margin: 0%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h3 {
+  font-family: 'Times New Roman', Times, serif;
+  color: #CDB380;
+}
+#outer{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+#profile-border{
+  background-color: #031634;
+  border-radius: 20px;
+  width: 35em;
+  height: fit-content;
+  padding: 2em;
+
+}
+#profile-picture{
+  margin-top: 2em;
+  text-align: center;
+}
+.picture{
+  width: 180px;
+  border-radius: 100px;
+}
+a {
+  text-decoration: none;
+  color: #036564;
+}
+
+i{
+  color: #CDB380;
+}
